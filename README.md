@@ -36,8 +36,6 @@ The code is primarily written in Python and relies on several scientific computi
 - Statsmodels
 - OpenTURNS
 
-Jupyter Notebook is also used for some numerical experiments and illustrations.
-
 ## Usage
 
 The Python modules and notebooks can be explored and executed individually.
