@@ -12,8 +12,6 @@ In particular, the implementation considers optimization problems involving expe
 
 - **`normal.py`**: Extended Normal distribution class providing additional geometrical tools, including Fisher information and exponential maps.
 
-- **`main.py`**: Main numerical implementation and examples.
-
 - **`sto_optim.ipynb`** and **`sto_optim_1.ipynb`**: Jupyter notebooks illustrating the stochastic optimization algorithms and numerical experiments.
 
 ## Requirements
