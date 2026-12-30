@@ -58,3 +58,7 @@ The exact availability of these operations depends on the distribution class.
 ## Scientific context
 
 This repository was developed as part of my PhD research on information geometry and its applications to probability distributions, with particular emphasis on truncated distributions and the associated Fisher-Rao geometry.
+
+## Author
+
+Baalu Belay Ketema
