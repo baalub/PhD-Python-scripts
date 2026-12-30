@@ -35,3 +35,7 @@ Some distribution classes and geometrical operations are provided by the `Multiv
 ## Scientific context
 
 This code was developed as part of my PhD research on stochastic optimization and distributional robustness using information geometry.
+
+## Author
+
+Baalu Belay Ketema
